@@ -15,5 +15,20 @@
     ],
     "stock": "1",
     "visible": true
+  },
+  {
+    "name": "T-shirt eterna gola redonda",
+    "image": "/uploads/WhatsApp Image 2026-12-10 at 15.58.38.jpeg",
+    "image_back": "/uploads/WhatsApp Image 2026-12-10 at 15.58.37 (1).jpeg",
+    "image_side": "/uploads/WhatsApp Image 2026-12-10 at 15.58.37.jpeg",
+    "category": "Conjuntos",
+    "colors": [
+      "Marrom"
+    ],
+    "sizes": [
+      "M",
+      "G"
+    ],
+    "visible": true
   }
 ]
