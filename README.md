@@ -1,15 +1,1 @@
-# UP MODA FITNESS
-
-Loja virtual de roupas de academia e moda fitness.
-
-## Sobre a loja
-
-Moda fitness com estilo, conforto e qualidade.
-
-Instagram: https://www.instagram.com/up_modafit/
-
-## Projeto
-
-Catálogo virtual de produtos com pedidos realizados pelo WhatsApp.
-
-Academia: TEAM CINTIA GRANDE
+# UP MODA FITNESS\n\nSite-catálogo da UP Moda Fitness. Pedidos pelo WhatsApp, sem pagamento no site.\n\nInstagram loja: https://www.instagram.com/up_modafit/\nInstagram academia: https://www.instagram.com/teamcintiagrand/\nWhatsApp: +55 42 99944-6880\n\nArquivos preparados para publicação no Cloudflare Pages e edição do catálogo pelo Pages CMS.\n
