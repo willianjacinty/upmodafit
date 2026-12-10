@@ -1,12 +1,19 @@
 [
   {
-    "name": "Conjunto Up",
-    "image": "/uploads/WhatsApp Image 2026-12-10 at 15.12.27.jpeg",
-    "category": "macaquinho",
-    "price": 259,
-    "colors": "laranja, preto, branco",
-    "sizes": "M - G",
-    "stock": "2",
+    "name": "Macacão reto alto giro",
+    "image": "/uploads/WhatsApp Image 2026-12-10 at 15.57.39.jpeg",
+    "image_back": "/uploads/WhatsApp Image 2026-12-10 at 15.57.39 (2).jpeg",
+    "image_side": "/uploads/WhatsApp Image 2026-12-10 at 15.57.39 (1).jpeg",
+    "category": "Macacões",
+    "price": 475.9,
+    "colors": [
+      "Preto"
+    ],
+    "sizes": [
+      "M",
+      "G"
+    ],
+    "stock": "1",
     "visible": true
   }
 ]
