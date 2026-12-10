@@ -31,5 +31,20 @@
       "G"
     ],
     "visible": true
+  },
+  {
+    "name": "Regata ajustada",
+    "image": "/uploads/WhatsApp Image 2026-12-10 at 16.00.16.jpeg",
+    "image_back": "/uploads/WhatsApp Image 2026-12-10 at 16.00.16 (2).jpeg",
+    "image_side": "/uploads/WhatsApp Image 2026-12-10 at 16.00.16 (1).jpeg",
+    "category": "Regatas",
+    "price": 239.9,
+    "colors": [
+      "Marrom"
+    ],
+    "sizes": [
+      "P"
+    ],
+    "visible": true
   }
 ]
