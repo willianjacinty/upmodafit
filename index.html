@@ -5,7 +5,17 @@
 <meta name="theme-color" content="#d7e65b"><meta name="description" content="UP Moda Fitness — moda fitness com conforto, estilo e atitude.">
 <title>UP Moda Fitness | Vista sua melhor versão</title>
 <link rel="icon" href="logo.png" type="image/png"><link rel="stylesheet" href="style.css">
-</head>
+<style>
+.hero.hero-boutique{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:0;min-height:0;padding:clamp(42px,5vw,76px) 24px;background:linear-gradient(160deg,#fffefa 20%,#f1ebf7 100%);border-bottom:5px solid var(--lime)}
+.boutique-logo{display:block;width:clamp(110px,12vw,160px);height:auto;object-fit:contain;border-radius:8px;margin:0 auto 28px}
+.hero-boutique .kicker{letter-spacing:2px}
+.hero.hero-boutique h1{font-size:clamp(36px,5vw,70px);letter-spacing:-.045em;line-height:1.1;margin:16px 0;max-width:950px}
+.hero-boutique>p{color:var(--muted);font-size:clamp(14px,1.3vw,17px);line-height:1.65;max-width:520px;margin:0 auto}
+.hero-boutique .actions{justify-content:center;margin:25px 0 0}
+.hero-boutique .primary{background:var(--deep);color:#fff}
+.hero-boutique .secondary{background:transparent;border-color:#b8a5ce;color:var(--deep)}
+@media(max-width:620px){.hero.hero-boutique{padding:38px 20px 44px}.hero-boutique .actions{width:100%;gap:10px}.hero-boutique .actions .btn{width:min(100%,290px)}}
+</style></head>
 <body>
 <header class="topbar">
  <a class="brand" href="#inicio"><img src="logo.png" alt="UP Moda Fitness"><span>UP <small>MODA FITNESS</small></span></a>
@@ -14,9 +24,12 @@
  <a class="nav-cta" href="https://wa.me/5542999446880" target="_blank" rel="noopener">Fale com a loja ↗</a>
 </header>
 <main>
-<section class="hero" id="inicio">
- <div class="hero-copy"><span class="kicker">MODA FITNESS • ESTILO • ATITUDE</span><h1>Seu treino.<br><em>Seu estilo.</em></h1><p>Looks fitness para acompanhar cada movimento. Encontre suas peças favoritas e faça seu pedido direto pelo WhatsApp.</p><div class="actions"><a class="btn primary" href="#catalogo">Ver catálogo</a><a class="btn secondary" href="https://wa.me/5542999446880?text=Ol%C3%A1%2C%20UP%20Moda%20Fitness!" target="_blank" rel="noopener">Comprar pelo WhatsApp</a></div><div class="mini-social"><span>SIGA A UP</span><a href="https://www.instagram.com/up_modafit/" target="_blank" rel="noopener">@up_modafit ↗</a></div></div>
- <div class="hero-art"><div class="hero-logo"><img src="logo.png" alt="Logo UP Moda Fitness"></div><div class="round-stamp">MOVE<br>WITH<br>CONFIDENCE</div><div class="hero-tag">VISTA SUA<br>MELHOR VERSÃO</div></div>
+<section class="hero hero-boutique" id="inicio">
+ <img class="boutique-logo" src="logo.png" alt="UP Moda Fitness">
+ <span class="kicker">MODA FITNESS • ESTILO • ATITUDE</span>
+ <h1>Vista sua <em>melhor versão.</em></h1>
+ <p>Conforto, estilo e liberdade para acompanhar cada movimento.</p>
+ <div class="actions"><a class="btn primary" href="#catalogo">Conheça nossa coleção ↗</a><a class="btn secondary" href="https://wa.me/5542999446880" target="_blank" rel="noopener">Comprar pelo WhatsApp</a></div>
 </section>
 <section class="ticker"><span>CONFORTO</span> ✳ <span>LIBERDADE</span> ✳ <span>ESTILO</span> ✳ <span>VOCÊ EM MOVIMENTO</span> ✳</section>
 <section class="catalog section" id="catalogo"><div class="section-head"><div><span class="kicker">ESCOLHA SEU LOOK</span><h2>Catálogo <em>UP</em></h2></div><p>Veja os produtos disponíveis. Para consultar cores, tamanhos e fazer seu pedido, fale com a nossa equipe.</p></div>
