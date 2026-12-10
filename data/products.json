@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "name": "Conjunto Up",
+    "image": "/uploads/WhatsApp Image 2026-12-10 at 15.12.27.jpeg",
+    "category": "macaquinho",
+    "price": 259,
+    "colors": "laranja, preto, branco",
+    "sizes": "M - G",
+    "stock": "2",
+    "visible": true
+  }
+]
