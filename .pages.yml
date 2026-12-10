@@ -15,24 +15,38 @@ content:
         type: string
         required: true
       - name: image
-        label: Foto do produto
+        label: Foto da frente (principal)
         type: image
         required: true
+      - name: image_back
+        label: Foto das costas
+        type: image
+      - name: image_side
+        label: Foto lateral
+        type: image
       - name: description
         label: Descrição
         type: text
       - name: category
         label: Categoria
-        type: string
+        type: select
+        options:
+          values: ["Conjuntos","Leggings","Tops","Shorts","Bermudas","Camisetas","Regatas","Macacões","Jaquetas","Moda fitness masculina","Acessórios","Outros"]
       - name: price
         label: Preço
         type: number
       - name: colors
         label: Cores disponíveis
-        type: string
+        type: select
+        list: true
+        options:
+          values: ["Preto","Branco","Lilás","Rosa","Verde-limão","Azul","Vermelho","Cinza","Bege","Marrom","Roxo","Verde","Amarelo","Laranja","Estampado"]
       - name: sizes
         label: Tamanhos disponíveis
-        type: string
+        type: select
+        list: true
+        options:
+          values: ["PP","P","M","G","GG","XG","XGG","Único"]
       - name: stock
         label: Estoque / disponibilidade
         type: string
