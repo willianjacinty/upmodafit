@@ -14,7 +14,8 @@
       "G"
     ],
     "stock": "1",
-    "visible": true
+    "visible": true,
+    "reference": "UP-10501"
   },
   {
     "name": "T-shirt eterna gola redonda",
@@ -30,7 +31,8 @@
       "M",
       "G"
     ],
-    "visible": true
+    "visible": true,
+    "reference": "UP-10502"
   },
   {
     "name": "Regata ajustada",
@@ -45,7 +47,8 @@
     "sizes": [
       "P"
     ],
-    "visible": true
+    "visible": true,
+    "reference": "UP-10503"
   },
   {
     "name": "Macacão Alto giro",
@@ -61,6 +64,7 @@
       "P",
       "M"
     ],
-    "visible": true
+    "visible": true,
+    "reference": "UP-10504"
   }
 ]
