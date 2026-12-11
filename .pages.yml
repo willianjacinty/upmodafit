@@ -9,7 +9,13 @@ content:
     path: data/products.json
     format: json
     list: true
+    view:
+      fields: [reference, name, price, visible]
+      search: [reference, name]
     fields:
+      - name: reference
+        label: Referência (automática)
+        type: string
       - name: name
         label: Nome do produto
         type: string
