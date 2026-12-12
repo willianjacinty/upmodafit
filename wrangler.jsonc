@@ -4,6 +4,18 @@
   "compatibility_date": "2026-12-10",
   "assets": {
     "directory": "./",
-    "not_found_handling": "single-page-application"
-  }
+    "not_found_handling": "single-page-application",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "main": "worker.js",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "upmodafit-db",
+      "database_id": "b78a7bfa-c175-4941-99df-4f27ecbf0a64"
+    }
+  ]
 }
