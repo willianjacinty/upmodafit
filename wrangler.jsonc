@@ -1,16 +1,7 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "upmodafit",
   "compatibility_date": "2026-12-10",
-  "assets": {
-    "directory": "./",
-    "not_found_handling": "single-page-application",
-    "binding": "ASSETS",
-    "run_worker_first": [
-      "/api/*"
-    ]
-  },
-  "main": "worker.js",
+  "pages_build_output_dir": ".",
   "d1_databases": [
     {
       "binding": "DB",
